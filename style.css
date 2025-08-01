@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #1a1a1a;
+    min-height: 100vh;
+}
+
+#stockGraph {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Ensure the canvas is behind everything else */
+    z-index: -1;
+}
+
+.bill {
+    position: absolute;
+    /* Start above the screen */
+    top: -500px;
+    width: 150px;
+    height: auto;
+    opacity: 0.7;
+    z-index: -2;
+}
+
+#pumpitup {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 10%;
+}
+
+#hayasaka {
+    position: fixed;
+    bottom: 0;
+    left: 300px;
+    width: 10%;
+}
